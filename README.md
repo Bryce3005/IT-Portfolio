@@ -8,8 +8,6 @@ Cybersecurity student focused on troubleshooting, system administration, network
 - Networking
 - SIEM Monitoring
 - Ticketing Systems
-- PowerShell
-- Python
 - Incident Response
 
 ---
@@ -49,4 +47,4 @@ Built a home SOC environment for log monitoring and threat detection.
 ## Contact
 - [LinkedIn](www.linkedin.com/in/bryce-falker)
 - [Gmail](brycefalker3005@gmail.com)
-- [Youtube](https://www.youtube.com/@brycefalker3005)
+
