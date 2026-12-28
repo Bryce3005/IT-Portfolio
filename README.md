@@ -1,6 +1,6 @@
 # Bryce Falker | IT Portfolio
 
-Cybersecurity student focused on troubleshooting, system administration, networking, and security operations.
+IT student focused on server deployment, Group Policy configuration, Active Directory setup, infrastructure security, and end-user support.
 
 ## Skills 
 - Active Directory
