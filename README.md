@@ -20,7 +20,7 @@ Cybersecurity student focused on troubleshooting, system administration, network
 ---
 ## Projects
 
-### Help Desk Lab
+### IT Environment Lab
 Simulated enterprise IT support environment using Windows Server, Active Directory, and ticket troubleshooting.
 - [View Repository](https://github.com/Bryce3005/help-desk)
 
@@ -30,6 +30,8 @@ Simulated enterprise IT support environment using Windows Server, Active Directo
 - Group Policy management
 - Network troubleshooting
 - Remote support
+- Active Directory
+- Server Configuration
 
 ---
 ### SOC Analyst Lab
