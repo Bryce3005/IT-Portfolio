@@ -1,4 +1,4 @@
-# Bryce Falker | IT & Cybersecurity Portfolio
+# Bryce Falker | IT Portfolio
 
 Cybersecurity student focused on troubleshooting, system administration, networking, and security operations.
 
