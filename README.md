@@ -34,7 +34,7 @@ Simulated enterprise IT support environment using Windows Server, Active Directo
 ---
 ### SOC Analyst Lab
 Built a home SOC environment for log monitoring and threat detection.
-- [View Repository](https://github.com/Bryce3005/soc-lab)
+- [View Repository](Coming Soon!!!)
 
 **Skills Demonstrated**
 - SIEM configuration
